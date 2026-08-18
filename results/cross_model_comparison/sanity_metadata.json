@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "samples": 8,
+  "multihead_attention_qkv_reset": true,
+  "checks": [
+    "horizontal_flip_equivariance",
+    "last_block_randomization",
+    "late_stage_randomization"
+  ]
+}

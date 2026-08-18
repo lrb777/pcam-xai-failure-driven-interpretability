@@ -1,0 +1,19 @@
+field,value,role
+eligible_cohort,153 ResNet-correct/ViT-wrong images,Cohort definition
+false_positive_count,75,Cohort composition
+false_negative_count,78,Cohort composition
+target,Original ViT-predicted class fixed after intervention,Target definition
+spatial_grid,14 x 14 regions,Protocol specification
+region_count,196,Protocol specification
+primary_fraction,Top-ranked 25% = 49 regions,Primary intervention
+primary_operator,Gaussian blur,Primary intervention
+random_controls,20 same-size matched random region sets,Primary control
+bottom_control,Bottom-ranked 25% = 49 regions,Secondary control
+secondary_operator,Image channel-mean replacement,Sensitivity analysis
+class_support,"s(t) = z for t = 1; s(t) = -z for t = 0",Estimand component
+score_drop,Original fixed-target support minus intervened fixed-target support,Estimand component
+targeted_advantage,Hotspot score drop minus mean score drop across 20 matched random controls,Primary estimand
+patch_occlusion_valid_n,152,Method-specific denominator
+other_method_valid_n,153,Method-specific denominator
+retraining,No,Boundary
+medical_correctness,Not evaluated,Boundary

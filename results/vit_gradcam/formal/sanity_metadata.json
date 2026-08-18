@@ -1,0 +1,19 @@
+{
+  "samples": 8,
+  "sample_ids": [
+    "00149645bae4ec1c2450eb179c0ddbd9581ec141",
+    "00440e6fecac3f22c5e61d1a842cc59058161f91",
+    "00db8536170a8b195dfb2022593725794d8d4cee",
+    "058b4893873953aee5ba314705dd89f22a19975d",
+    "06b9b7583bd3490e0f4198cd0eae52c90ce6409b",
+    "08e3264a81a85c27ec8527b0a7d10f08ad4a08e1",
+    "02a5c4686f2c36747511a8a67d44c1c3fd06cf14",
+    "060eab023fdbe853191d29696da577d5de63400f"
+  ],
+  "checks": [
+    "horizontal_flip_equivariance",
+    "last_block_randomization",
+    "late_stage_randomization"
+  ],
+  "target": "ground_truth"
+}

@@ -1,0 +1,9 @@
+stratum,comparison_group,n
+both_tn,both_correct,1023
+resnet_tn_vit_fp,resnet_correct_vit_wrong,75
+resnet_fp_vit_tn,vit_correct_resnet_wrong,52
+both_fp,both_wrong,40
+both_fn,both_wrong,21
+resnet_fn_vit_tp,vit_correct_resnet_wrong,15
+resnet_tp_vit_fn,resnet_correct_vit_wrong,78
+both_tp,both_correct,696

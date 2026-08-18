@@ -1,0 +1,4 @@
+implementation,model,activation_source,source_shape_before_adaptation,adaptation_for_gradcam,shared_computation,output_type,display_scope
+ResNet Grad-CAM,ResNet-50,layer4[-1].conv3,7x7 spatial convolutional feature maps,none,"class-score gradients; spatial gradient average; channel weighting; weighted activation sum; ReLU",class-targeted spatial ranking,"architecture source and shared computation only"
+ViT Grad-CAM,ViT-B/16,encoder.layers[-1].ln_1,197 tokens including one classification token,"remove classification token; reshape 196 patch tokens to 14x14", "class-score gradients; spatial gradient average; channel weighting; weighted activation sum; ReLU",class-targeted spatial ranking,"architecture source and shared computation only"
+

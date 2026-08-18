@@ -1,0 +1,9 @@
+component,recorded_implementation,displayed_representation,interpretation_limit
+target score,binary class-specific score s_t,selected class score node,method target rather than a performance metric
+positive gradient,clamp d s_t / d A_l^(h) at zero,G_l^(h) matrix,does not establish causal or medical importance
+attention weighting,A_l^(h) element-wise multiplied by G_l^(h),paired conceptual matrices and multiplication sign,no measured attention or gradient values displayed
+head aggregation,mean weighted matrices across heads,W_l matrix,one implemented aggregation rule
+rollout preparation,add identity then row-normalise,W_tilde_l matrix,Chefer-style local implementation rather than complete LRP
+layer propagation,R_0 = I and R_l = W_tilde_l R_(l-1),ordered matrices across 12 layers,does not itself measure faithfulness
+spatial extraction,select cumulative class-token row and remove the class-token position,196 patch scores reshaped to 14 x 14,not a pathology annotation or tumour mask
+

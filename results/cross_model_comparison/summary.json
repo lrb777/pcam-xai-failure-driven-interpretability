@@ -1,0 +1,15 @@
+{
+  "resnet_checkpoint_epoch": 6,
+  "vit_checkpoint_epoch": 11,
+  "validation_n": 2000,
+  "spatial_cohort_n": 381,
+  "informative_n": 281,
+  "duplicate_audit": {
+    "audited_images": 17000,
+    "exact_collision_rows": 0,
+    "dhash_collision_rows": 9,
+    "dhash_cross_split_pairs": 24,
+    "minimum_dhash_pair_mae": 0.057936325669288635,
+    "maximum_dhash_pair_correlation": 0.8106714283813605
+  }
+}

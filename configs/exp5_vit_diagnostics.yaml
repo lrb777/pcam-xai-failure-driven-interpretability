@@ -1,0 +1,52 @@
+seed: 42
+device: auto
+
+data:
+  root: data/pcam
+  train_size: 10000
+  val_size: 2000
+  holdout_size: 5000
+  holdout_seed: 1042
+  image_size: 224
+  num_workers: 0
+
+model:
+  checkpoint: results/exp5_vit_focal_weighted/checkpoints/vit_b16_best.pt
+  predictions: results/exp5_vit_focal_weighted/metrics/val_predictions.csv
+
+extraction:
+  batch_size: 16
+  max_logit_difference: 0.000001
+
+concept_validation:
+  names:
+    - nuclear_density_proxy
+    - tissue_fraction
+    - hematoxylin_dominance
+    - eosin_dominance
+    - focus_score
+  max_train_per_cell: 200
+  min_eval_per_side: 200
+  cv_folds: 3
+  bootstrap_repetitions: 2000
+  permutation_repetitions: 20
+  n_jobs: -1
+
+head_diagnostics:
+  linear_cv_folds: 5
+  knn_cv_folds: 3
+  knn_tuning_size: 4000
+  mlp_seeds: [42, 43, 44]
+  mlp_hidden_dim: 128
+  mlp_dropout: 0.2
+  mlp_learning_rate: 0.001
+  mlp_weight_decay: 0.0001
+  mlp_batch_size: 256
+  mlp_max_epochs: 60
+  mlp_patience: 8
+  mlp_dev_fraction: 0.15
+  bootstrap_repetitions: 2000
+  n_jobs: -1
+
+output:
+  dir: results/exp5_vit_focal_weighted/diagnostics

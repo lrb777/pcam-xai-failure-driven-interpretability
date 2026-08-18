@@ -1,0 +1,41 @@
+seed: 42
+device: auto
+
+data:
+  root: data/pcam
+  image_size: 224
+
+model:
+  checkpoint: results/exp5_vit_focal_weighted/checkpoints/vit_b16_best.pt
+  expected_epoch: 11
+
+cohort:
+  manifest: results/cross_model_comparison/spatial_cohort.csv
+  existing_maps: results/cross_model_comparison/maps
+  pilot_samples_per_outcome: 6
+
+spatial:
+  target: ground_truth
+  patch_size: 16
+  occlusion_batch_size: 32
+  deletion_batch_size: 16
+  blur_kernel: 31
+  deletion_fractions: [0.0, 0.1, 0.25, 0.5, 0.75, 1.0]
+  topk_fraction: 0.2
+  bootstrap_repetitions: 2000
+  max_logit_difference: 0.000001
+
+torchcam:
+  version: 0.4.2.dev0
+  source_repository: https://github.com/frgfm/torch-cam
+  source_commit: 5ec02d97cd93a55cf968598fb2abf1329e92eef2
+  source_archive_sha256: c1563a4fe8add1c1238e5609a7d79fe90a780f942c60e4010b94126beb61f3f6
+  target_layer: encoder.layers[-1].ln_1
+
+sanity:
+  samples: 8
+  horizontal_flip: true
+  parameter_randomization: true
+
+output:
+  dir: results/vit_gradcam

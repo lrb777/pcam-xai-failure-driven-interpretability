@@ -1,0 +1,8 @@
+component,recorded_implementation,displayed_representation,interpretation_limit
+layer capture,attention tensor and encoder-layer output tokens for every layer,attention matrix and token sequence,no measured tensor values displayed
+layer-specific score,encoder-normalise layer tokens then mean across tokens and apply the classifier head,s_t,l score route,project-specific layer score construction
+positive gradient,clamp d s_t,l / d A_l^(h) at zero,G_l^(h) matrix,does not by itself establish faithfulness or medical importance
+within-layer reduction,mean positive gradients across attention heads and query-token rows then exclude the class-token key position,m_l vector with 196 patch scores,no attention-times-gradient product and no rollout multiplication
+across-layer aggregation,mean m_l across the 12 encoder layers,three conceptual layer vectors and mean,no measured layer vectors displayed
+output reshape,reshape the mean 196-patch vector to 14 x 14,class-specific conceptual patch-ranking grid,not a pathology annotation or tumour mask
+

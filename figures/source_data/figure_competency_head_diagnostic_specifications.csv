@@ -1,0 +1,10 @@
+component,recorded_implementation,displayed_representation,interpretation_limit
+selected checkpoints,trained ResNet-50 and ViT-B/16 checkpoint including original binary head,paired model block,does not imply equal predictive performance
+competency cohort,fixed 5000-image holdout used for paired predictive comparison,conceptual image stack,no patient or source-slide validation
+competency estimand,holdout ROC AUC with bootstrap uncertainty,metric node,prediction metric rather than attribution metric
+frozen representation,same trained backbone weights are fixed during replacement-head fitting,lock and embedding vector,no end-to-end retraining
+head-fitting data,10000 training embeddings,head-fitting node,stored image-level representations
+linear replacement,regularised logistic regression for both backbones with fivefold cross-validation,head label,tests a linear decision boundary
+nonlinear replacement,small 128-hidden-unit MLP for ViT-B/16 with dropout 0.2 and seeds 42 43 44,secondary head label,diagnostic rather than model redesign
+head evaluation,original and replacement heads evaluated on the same 5000 holdout embeddings,comparison node,headroom does not identify a unique architectural cause
+

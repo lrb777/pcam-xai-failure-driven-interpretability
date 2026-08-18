@@ -1,0 +1,4 @@
+figure,panel,claim,source_file,row_filter,n,estimand,display_transform,limitation
+Model architecture principles,a - ResNet-50,"ResNet-50 builds spatial features through convolutional and residual stages before global pooling and a binary head.","project model builder and canonical ResNet definition",ResNet-50,not applicable,architecture definition,vector schematic; modules simplified and not drawn to scale,"does not represent learned features, performance or explanation quality"
+Model architecture principles,b - ViT-B/16,"ViT-B/16 divides a 224x224 input into 16x16-pixel patches and aggregates patch-token information through self-attention before a summary-token binary head.","project model builder and canonical ViT definition",ViT-B/16,not applicable,architecture definition,vector schematic; modules simplified and not drawn to scale,"attention connections are conceptual and are not attribution values or evidence of explanation faithfulness"
+

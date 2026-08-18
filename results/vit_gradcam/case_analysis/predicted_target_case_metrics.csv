@@ -1,0 +1,6 @@
+id,vit_outcome,ground_truth_target,prediction_target,vit_probability,maximum_method_logit_difference,vit_rollout_constant,vit_transformer_attribution_constant,vit_legrad_constant,vit_gradcam_constant,vit_occlusion_constant
+a5a2dd085bafb481bbc8b1b76a5906dcb0508f6c,FN,1,0,0.4665592908859253,6.556510925292969e-07,False,False,False,False,False
+281144052abf62115e7db6ad4637e070bb0854b1,FP,0,1,0.5404486656188965,5.21540641784668e-07,False,False,False,False,False
+ccca40aa51a51201fa02b82af56263be4697a6e3,FP,0,1,0.6511479616165161,1.7881393432617188e-07,False,False,False,False,False
+d58aff9859bb30bd0ec9798c81686caf8a0db77b,FP,0,1,0.5879219770431519,3.2782554626464844e-07,False,False,False,False,False
+2b04059b2712dbe4892bbde975ae56746731a8aa,FP,0,1,0.5306957364082336,7.599592208862305e-07,False,False,False,False,False

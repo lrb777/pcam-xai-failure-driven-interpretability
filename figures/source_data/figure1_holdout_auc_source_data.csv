@@ -1,0 +1,3 @@
+figure,panel,record_type,model_or_contrast,estimate,ci_low,ci_high,n,source_file,row_filter,display_transform
+Figure 1,single panel,model ROC AUC,ResNet-50,0.9816950306048345,0.978435700798838,0.9850253677767402,5000,results/cross_model_comparison/performance_metrics.csv,split=holdout; model=resnet; metric=auc,rounded to 6 decimals for annotation only
+Figure 1,single panel,model ROC AUC,ViT-B/16,0.9665346197738355,0.9619374499429401,0.9710613134142547,5000,results/cross_model_comparison/performance_metrics.csv,split=holdout; model=vit; metric=auc,rounded to 6 decimals for annotation only

@@ -1,0 +1,2 @@
+figure,panel,claim,source_file,row_filter,n,estimand,display_transform,limitation
+Figure 1,single panel - model estimates,ResNet-50 had higher holdout ROC AUC than ViT-B/16 in the fixed image-level comparison.,results/cross_model_comparison/performance_metrics.csv,"split=holdout; metric=auc; model in {resnet, vit}",5000,ROC AUC for the PCam reference label on the fixed holdout,point and reported 95% bootstrap CI; values rounded to 6 decimals for annotation,"Image-level holdout only; no patient-, source-slide-, external-cohort, or clinical generalisation."

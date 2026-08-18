@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated MSc project report."
+title: "Failure-Driven Interpretability in PCam Classification"
+type: software
+version: v1.0-submission
+date-released: 2026-08-18
+license: MIT
+authors:
+  - family-names: Li
+    given-names: Ruibo

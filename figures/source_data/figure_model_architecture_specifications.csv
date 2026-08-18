@@ -1,0 +1,4 @@
+model,input_pixels,patch_pixels,patch_grid,patch_tokens,sequence_tokens,encoder_blocks,attention_heads,hidden_dimension,residual_stage_blocks,pretraining,output_head,display_scope
+ResNet-50,224,not applicable,not applicable,not applicable,not applicable,not applicable,not applicable,not applicable,"3;4;6;3",ImageNet1K_V2,single linear output,"input; convolutional stem; residual computation; late spatial grid; global average pooling; binary score"
+ViT-B/16,224,16,14x14,196,197,12,12,768,not applicable,ImageNet1K_V1,single linear output,"input; patching; token and position embeddings; self-attention encoder; summary token; binary score"
+

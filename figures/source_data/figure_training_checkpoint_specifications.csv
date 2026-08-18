@@ -1,0 +1,18 @@
+field,value,role
+training_images,10000,Training design
+validation_images,2000,Checkpoint selection
+holdout_images,5000,Not used for checkpoint selection
+maximum_epochs,20,Training design
+early_stopping_metric,Validation ROC AUC,Checkpoint rule
+early_stopping_patience,5,Checkpoint rule
+minimum_monitored_change,0.001,Checkpoint rule
+resnet_recorded_epochs,10,Source-data accounting
+resnet_checkpoint_epoch,6,Selected checkpoint
+vit_recorded_epochs,16,Source-data accounting
+vit_checkpoint_epoch,11,Selected checkpoint
+training_runs_per_model,1,Replicate accounting
+smoothing,None,Display transform
+interpolation,None,Display transform
+uncertainty,None available,Statistical boundary
+holdout_used_for_selection,No,Leakage boundary
+vit_training_failure_claim,Not supported,Inference boundary

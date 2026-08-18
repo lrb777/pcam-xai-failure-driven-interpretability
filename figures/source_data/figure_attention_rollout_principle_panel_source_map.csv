@@ -1,0 +1,4 @@
+figure,panel,claim,source_file,row_filter,n,estimand,display_transform,limitation
+Attention Rollout principle,a - per-layer preparation,"Each ViT layer's attention heads are averaged and combined with the identity matrix as 0.5 A_l + 0.5 I.",src/vit_rollout.py,"rollout_map: attn.mean(dim=1); a_res = 0.5*a + 0.5*I",12 encoder layers,method implementation,conceptual vector matrices with no measured cell values,"no class score or gradient; no faithfulness inference"
+Attention Rollout principle,b - propagation and extraction,"Residual-adjusted matrices are recursively multiplied and the cumulative class-token row to 196 patch positions is reshaped to 14 x 14.",src/vit_rollout.py,"rollout_map: R = a_res @ R; R[0,1:].reshape(14,14)",one output ranking per image,method implementation,conceptual matrix sequence and patch grid,"target-independent ranking; not a pathology label or tumour mask"
+

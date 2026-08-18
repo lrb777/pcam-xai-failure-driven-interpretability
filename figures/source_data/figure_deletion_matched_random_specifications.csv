@@ -1,0 +1,14 @@
+field,value,role
+input_size,224 x 224 pixels,Protocol specification
+spatial_grid,14 x 14 regions,Protocol specification
+region_count,196,Protocol specification
+region_size,16 x 16 input pixels,Protocol specification
+primary_operator,Gaussian blur with kernel size 31,Protocol specification
+deletion_fractions,"0; 0.10; 0.25; 0.50; 0.75; 1.00",Protocol specification
+ranked_path,Attribution-ranked region order,Primary path
+control_path,Matched random region order,Control path
+class_target,Identical within each paired comparison,Matching condition
+faithfulness_gain,Random-order deletion-curve AUC minus attribution-ranked deletion-curve AUC,Estimand definition
+positive_gain,Attribution-ranked deletion reduces the specified score faster than the matched random order,Interpretation
+classification_roc_auc,Not displayed and not interchangeable with deletion-curve AUC,Boundary
+medical_correctness,Not evaluated,Boundary

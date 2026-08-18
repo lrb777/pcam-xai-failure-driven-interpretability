@@ -1,0 +1,11 @@
+OS: Windows-10-10.0.26200-SP0
+Python: 3.11.6 (tags/v3.11.6:8b6ee5b, Oct  2 2023, 14:57:12) [MSC v.1935 64 bit (AMD64)]
+PyTorch: 2.5.1+cu121
+CUDA available: True
+CUDA version: 12.1
+cuDNN: 90100
+GPU: NVIDIA GeForce RTX 3060 Laptop GPU
+NumPy: 1.26.4
+TorchCAM: 0.4.2.dev0
+TorchCAM source: https://github.com/frgfm/torch-cam/commit/5ec02d97cd93a55cf968598fb2abf1329e92eef2
+TorchCAM source archive SHA256: c1563a4fe8add1c1238e5609a7d79fe90a780f942c60e4010b94126beb61f3f6

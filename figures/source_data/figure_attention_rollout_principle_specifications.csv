@@ -1,0 +1,8 @@
+component,recorded_implementation,displayed_representation,interpretation_limit
+encoder layers,12 ViT-B/16 encoder layers,stacked conceptual attention matrices,no measured attention values displayed
+head aggregation,mean across attention heads within each layer,A_l = mean_h A_l^(h),does not select an output class
+residual combination,0.5 A_l + 0.5 I,identity matrix added to each head-averaged layer matrix,method construction rather than a result
+layer propagation,R_0 = I and R_l = A_tilde_l R_(l-1),ordered matrices from layer 1 through layer 12,does not measure explanation faithfulness
+spatial extraction,select cumulative class-token row and remove class-token position,196 patch scores,not a pathology annotation
+output reshape,196 patch scores reshaped to 14 x 14,conceptual patch-ranking grid,not a measured heatmap or tumour mask
+

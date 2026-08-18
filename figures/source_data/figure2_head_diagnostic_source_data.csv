@@ -1,0 +1,4 @@
+figure,panel,record_type,model_or_contrast,estimate,ci_low,ci_high,n,source_file,row_filter,display_transform
+Figure 2,single panel,holdout ROC AUC,"ViT-B/16, checkpoint head",0.9665346197738355,0.9617379811183734,0.9708241352837431,5000,results/cross_model_comparison/representation_head_metrics.csv,backbone=vit; head=checkpoint_head; metric=auc,rounded to 6 decimals for annotation only
+Figure 2,single panel,holdout ROC AUC,"ViT-B/16, logistic-regression head",0.9717200539475049,0.9673177964519141,0.975901051976346,5000,results/cross_model_comparison/representation_head_metrics.csv,backbone=vit; head=logistic_regression; metric=auc,rounded to 6 decimals for annotation only
+Figure 2,single panel,holdout ROC AUC,"ResNet-50, logistic-regression head",0.9862231351799979,0.9831694034650897,0.9890164622886191,5000,results/cross_model_comparison/representation_head_metrics.csv,backbone=resnet; head=logistic_regression; metric=auc,rounded to 6 decimals for annotation only

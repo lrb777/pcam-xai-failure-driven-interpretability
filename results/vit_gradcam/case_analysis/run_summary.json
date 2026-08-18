@@ -1,0 +1,13 @@
+{
+  "valid_formal_cases": 378,
+  "selection_rows": 8,
+  "unique_selected_cases": 7,
+  "outcome_median_cases": 4,
+  "fp_spectrum_cases": 4,
+  "predicted_target_error_cases": 5,
+  "predicted_target_deletion_rows": 35,
+  "predicted_target_inferential": false,
+  "selection_uses_heatmap_visuals": false,
+  "bootstrap_repetitions": 2000,
+  "seed": 42
+}

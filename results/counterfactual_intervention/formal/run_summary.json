@@ -1,0 +1,206 @@
+{
+  "status": "complete_with_limitations",
+  "mode": "formal",
+  "limited": false,
+  "device": "cuda",
+  "completed_at": "2026-08-03T20:48:16",
+  "elapsed_seconds": 1461.3657565116882,
+  "config_sha256": "cf246debd48cddaba77efd754fbaa95d0f1b4435c76b396b6b99976ea6c835e4",
+  "resnet_checkpoint_epoch": 6,
+  "vit_checkpoint_epoch": 11,
+  "resnet_checkpoint_sha256": "1524ce02bd1ab86346452265077524a43edd359565c19bb464acd03e5c0b3d34",
+  "vit_checkpoint_sha256": "41805fd22ac7f344d18ccd150a891cf77e789d9fc3c76bff96c18a243a955364",
+  "sample_count": 153,
+  "expected_sample_count": 153,
+  "max_probability_difference": 0.001060308883130967,
+  "probability_tolerance": 0.001,
+  "boundary_signflips": 1,
+  "execution_pass": false,
+  "cache_identity": {
+    "schema_version": 2,
+    "config_sha256": "cf246debd48cddaba77efd754fbaa95d0f1b4435c76b396b6b99976ea6c835e4",
+    "resnet_checkpoint_sha256": "1524ce02bd1ab86346452265077524a43edd359565c19bb464acd03e5c0b3d34",
+    "vit_checkpoint_sha256": "41805fd22ac7f344d18ccd150a891cf77e789d9fc3c76bff96c18a243a955364",
+    "implementation_hashes": {
+      "src/counterfactual_intervention.py": "4a4b6f74a7f98b39ccc000dcf808a24d87a759709bee07cbc48cab23bddb7635",
+      "src/run_counterfactual_intervention.py": "5968db432fd4b0e5a6138cfeb485615fbe8517b8395eb4cc961f6cab6c2c45f0",
+      "src/cross_model_comparison.py": "ba5b9c62b4dc2d29cb76283bb974accb382ecd96424a3d713553072210f30340",
+      "src/vit_interpretability.py": "4d286341946a5e1c4679bc27fd919c028c7dcc1332f65932cc540632c9c7c877",
+      "src/run_vit_gradcam.py": "0cb69aac9f17e24279d54fe51d3fc9a5023b0472f7b4853ffeea10a02ea76b93",
+      "src/models.py": "bcffb6be238ce36ca2c1034713d892f39a6602ba5d2b322d46a4b1564fb8dce3",
+      "src/data.py": "8a9b5cb5f8cdf84f2f9208e8aacbba10fcf62aa9e9e012f69d49bc6521158d2a",
+      "src/metrics.py": "78f6efe9885cefc6ba378fc6152b1be804f1a557fef7970c71fcbe273912f572"
+    }
+  },
+  "summary": {
+    "mode": "formal",
+    "sample_count": 153,
+    "expected_sample_count": 153,
+    "record_count": 153,
+    "outcome_counts": {
+      "FP": 75,
+      "FN": 78
+    },
+    "outcome_counts_by_stratum": {
+      "resnet_tp_vit_fn": 78,
+      "resnet_tn_vit_fp": 75
+    },
+    "bootstrap_repetitions": 2000,
+    "bootstrap_seed": 42,
+    "random_control_seeds": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119
+    ],
+    "inferential": true,
+    "boundary_sensitivity_excluded_ids": [
+      "a5cf7e8e7538033c916578a77f9f60bca1edec1c"
+    ],
+    "boundary_sensitivity_n": 152,
+    "primary_targeted_advantage": [
+      {
+        "method": "gradcam",
+        "mean_targeted_advantage": 0.11341978238335905,
+        "ta_ci_low": 0.055211929788784364,
+        "ta_ci_high": 0.17256513012411503,
+        "ta_bootstrap_p": 0.0,
+        "holm_p": 0.0
+      },
+      {
+        "method": "legrad",
+        "mean_targeted_advantage": 0.21963785917148546,
+        "ta_ci_low": 0.1683865653249621,
+        "ta_ci_high": 0.27405339788979227,
+        "ta_bootstrap_p": 0.0,
+        "holm_p": 0.0
+      },
+      {
+        "method": "occlusion",
+        "mean_targeted_advantage": 0.133510934954948,
+        "ta_ci_low": 0.0700452116986784,
+        "ta_ci_high": 0.20101004478496753,
+        "ta_bootstrap_p": 0.0,
+        "holm_p": NaN
+      },
+      {
+        "method": "rollout",
+        "mean_targeted_advantage": 0.05060971105477721,
+        "ta_ci_low": 0.009421600559354475,
+        "ta_ci_high": 0.09243433952965312,
+        "ta_bootstrap_p": 0.014,
+        "holm_p": NaN
+      },
+      {
+        "method": "transformer_attribution",
+        "mean_targeted_advantage": 0.29916131826358455,
+        "ta_ci_low": 0.24406983200283502,
+        "ta_ci_high": 0.3558326520691991,
+        "ta_bootstrap_p": 0.0,
+        "holm_p": 0.0
+      }
+    ],
+    "boundary_sensitivity_primary": [
+      {
+        "method": "transformer_attribution",
+        "outcome": "overall",
+        "n": 152,
+        "targeted_advantage": 0.30173815315059693,
+        "ta_ci_low": 0.24638342748411632,
+        "ta_ci_high": 0.358518275025204,
+        "ta_bootstrap_p": 0.0,
+        "selective_correction_advantage": 0.2513157894736842,
+        "selective_ci_low": 0.18650493421052633,
+        "selective_ci_high": 0.315797697368421,
+        "selective_bootstrap_p": 0.0,
+        "holm_p": 0.0
+      },
+      {
+        "method": "legrad",
+        "outcome": "overall",
+        "n": 152,
+        "targeted_advantage": 0.2209337873991899,
+        "ta_ci_low": 0.170097409891699,
+        "ta_ci_high": 0.27486070493795933,
+        "ta_bootstrap_p": 0.0,
+        "selective_correction_advantage": 0.16578947368421051,
+        "selective_ci_low": 0.10916118421052633,
+        "selective_ci_high": 0.22993421052631577,
+        "selective_bootstrap_p": 0.0,
+        "holm_p": 0.0
+      },
+      {
+        "method": "gradcam",
+        "outcome": "overall",
+        "n": 152,
+        "targeted_advantage": 0.11350358443077742,
+        "ta_ci_low": 0.05566439836567712,
+        "ta_ci_high": 0.17445433153799514,
+        "ta_bootstrap_p": 0.0,
+        "selective_correction_advantage": 0.06052631578947368,
+        "selective_ci_low": -0.0065871710526315816,
+        "selective_ci_high": 0.12828947368421054,
+        "selective_bootstrap_p": 0.077,
+        "holm_p": 0.0
+      }
+    ]
+  },
+  "primary_targeted_advantage": [
+    {
+      "method": "gradcam",
+      "mean_targeted_advantage": 0.11341978238335905,
+      "ta_ci_low": 0.055211929788784364,
+      "ta_ci_high": 0.17256513012411503,
+      "ta_bootstrap_p": 0.0,
+      "holm_p": 0.0
+    },
+    {
+      "method": "legrad",
+      "mean_targeted_advantage": 0.21963785917148546,
+      "ta_ci_low": 0.1683865653249621,
+      "ta_ci_high": 0.27405339788979227,
+      "ta_bootstrap_p": 0.0,
+      "holm_p": 0.0
+    },
+    {
+      "method": "occlusion",
+      "mean_targeted_advantage": 0.133510934954948,
+      "ta_ci_low": 0.0700452116986784,
+      "ta_ci_high": 0.20101004478496753,
+      "ta_bootstrap_p": 0.0,
+      "holm_p": NaN
+    },
+    {
+      "method": "rollout",
+      "mean_targeted_advantage": 0.05060971105477721,
+      "ta_ci_low": 0.009421600559354475,
+      "ta_ci_high": 0.09243433952965312,
+      "ta_bootstrap_p": 0.014,
+      "holm_p": NaN
+    },
+    {
+      "method": "transformer_attribution",
+      "mean_targeted_advantage": 0.29916131826358455,
+      "ta_ci_low": 0.24406983200283502,
+      "ta_ci_high": 0.3558326520691991,
+      "ta_bootstrap_p": 0.0,
+      "holm_p": 0.0
+    }
+  ]
+}

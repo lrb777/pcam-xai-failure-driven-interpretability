@@ -1,0 +1,64 @@
+{
+  "mode": "formal",
+  "sample_count": 381,
+  "expected_sample_count": 381,
+  "outcome_counts": {
+    "FP": 115,
+    "TN": 102,
+    "FN": 99,
+    "TP": 65
+  },
+  "finite_maps": 381,
+  "constant_maps": 3,
+  "constant_map_fraction": 0.007874015748031496,
+  "constant_map_ids": [
+    "17706c18f8bb4a9c5de60ff08b23b20d12f730f9",
+    "6350240f8b20054b03756794b6735c048bbc7c0a",
+    "add53c19457fec73eb05603ea4b50c269fcc8e1f"
+  ],
+  "valid_maps_for_ranking": 378,
+  "valid_faithfulness_n": 378,
+  "maximum_logit_difference": 0.0,
+  "mean_runtime_seconds": 0.04687031181101774,
+  "mean_faithfulness_gain": 0.023323205624899222,
+  "positive_gain_fraction": 0.7037037037037037,
+  "inferential": true,
+  "torchcam_version": "0.4.2.dev0",
+  "torchcam_source_commit": "5ec02d97cd93a55cf968598fb2abf1329e92eef2",
+  "torchcam_source_archive_sha256": "c1563a4fe8add1c1238e5609a7d79fe90a780f942c60e4010b94126beb61f3f6",
+  "faithfulness_gain_ci95": [
+    0.018713964756588063,
+    0.027767129155176453
+  ],
+  "execution_pass": true,
+  "technical_pass": false,
+  "sanity_checks": [
+    {
+      "check": "horizontal_flip_equivariance",
+      "method": "vit_gradcam",
+      "n_total": 8,
+      "n_valid": 8,
+      "mean_spearman": 0.7580924179,
+      "median_spearman": 0.7793134811,
+      "constant_comparisons": 0
+    },
+    {
+      "check": "last_block_randomization",
+      "method": "vit_gradcam",
+      "n_total": 8,
+      "n_valid": 8,
+      "mean_spearman": -0.183210954,
+      "median_spearman": -0.1754719304,
+      "constant_comparisons": 0
+    },
+    {
+      "check": "late_stage_randomization",
+      "method": "vit_gradcam",
+      "n_total": 8,
+      "n_valid": 5,
+      "mean_spearman": 0.1230240318,
+      "median_spearman": 0.1090968413,
+      "constant_comparisons": 3
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+check,method,n_total,n_valid,mean_spearman,median_spearman,constant_comparisons
+horizontal_flip_equivariance,vit_gradcam,8,8,0.7580924179442753,0.7793134811255025,0
+last_block_randomization,vit_gradcam,8,8,-0.18321095396734235,-0.17547193043865486,0
+late_stage_randomization,vit_gradcam,8,5,0.12302403183520372,0.10909684126410815,3

@@ -1,0 +1,9 @@
+component,recorded_implementation,displayed_representation,interpretation_limit
+model input,224 x 224 transformed image,conceptual 14 x 14 patch grid,no real image or measured pixel values displayed
+target score,probability for selected class t,p_t(x),class-specific model quantity rather than classification performance
+baseline,Gaussian-blurred version of the same image with kernel size 31,conceptual blue blurred grid,operator-specific reference
+patch perturbation,replace one 16 x 16 patch with its spatially matched blurred content,one highlighted grid cell,local artificial intervention
+patch score,d_j = p_t(x) - p_t(x^(j)),score-drop equation,conditional on the model target and blur operator
+map normalisation,clip negative drops to zero and min-max normalise,conceptual ranked vector,no measured score values displayed
+output reshape,196 patch scores reshaped to 14 x 14,conceptual Patch Occlusion ranking,not a pathology annotation or tumour mask
+

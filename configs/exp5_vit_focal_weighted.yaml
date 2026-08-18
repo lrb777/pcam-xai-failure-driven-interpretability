@@ -1,0 +1,33 @@
+# Experiment 5: ViT-B/16 with Focal + Balanced α (matched protocol with ResNet-50 Exp4)
+experiment: exp5_vit_focal_weighted
+
+data:
+  root: "data/pcam"
+  train_size: 10000
+  val_size: 2000
+  image_size: 224
+  seed: 42
+  num_workers: 0
+
+model:
+  name: vit_b_16
+  pretrained: true
+  freeze_backbone: false
+
+training:
+  epochs: 20
+  batch_size: 16
+  learning_rate: 0.0001
+  weight_decay: 0.01
+  threshold: 0.5
+  use_amp: true
+  early_stopping:
+    patience: 5
+    min_delta: 0.001
+  loss:
+    type: focal_weighted
+    # focal_alpha is auto-computed: (total - pos) / total
+    focal_gamma: 2.0
+
+output:
+  dir: "results/exp5_vit_focal_weighted"

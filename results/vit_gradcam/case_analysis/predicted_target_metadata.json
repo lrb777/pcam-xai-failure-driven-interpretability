@@ -1,0 +1,14 @@
+{
+  "sample_count": 5,
+  "sample_ids": [
+    "a5a2dd085bafb481bbc8b1b76a5906dcb0508f6c",
+    "281144052abf62115e7db6ad4637e070bb0854b1",
+    "ccca40aa51a51201fa02b82af56263be4697a6e3",
+    "d58aff9859bb30bd0ec9798c81686caf8a0db77b",
+    "2b04059b2712dbe4892bbde975ae56746731a8aa"
+  ],
+  "checkpoint_epoch": 11,
+  "target": "vit_prediction",
+  "inferential": false,
+  "purpose": "case-level error diagnosis only"
+}

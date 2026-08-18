@@ -1,0 +1,2 @@
+figure,panel,model,method,metric,estimate,ci_low,ci_high,n,source_file,row_filter,display_transform
+Figure 3,single panel,ViT-B/16,Attention Rollout,mean faithfulness gain,-0.0006029659789300039,-0.00533657695332987,0.004160569759325328,381,results/cross_model_comparison/faithfulness_summary.csv,model=vit; method=rollout; comparison_group=all; metric=mean_faithfulness_gain,horizontal bar; recorded 95% CI; annotation rounded to 6 decimals

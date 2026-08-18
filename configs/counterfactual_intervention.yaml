@@ -1,0 +1,71 @@
+# Counterfactual intervention on predicted-class hotspots.
+# Stage 4b: suppress ViT wrong-class hotspots on fixed model-disagreement errors
+# and measure whether the erroneous prediction weakens or corrects.
+#
+# Frozen protocol:
+# - Cohort: ALL 153 images with comparison_group == resnet_correct_vit_wrong from
+#   results/cross_model_comparison/spatial_cohort.csv (75 resnet_tn_vit_fp + 78
+#   resnet_tp_vit_fn). No selection by heatmap appearance or experimental result.
+# - ViT target: the ORIGINAL predicted (wrong) class; FP uses +logit, FN uses -logit.
+#   The target never changes after intervention, and heatmaps are generated once
+#   on the original image only.
+# - ResNet target: its original correct class (equals the label on this cohort).
+# - Main explainers: Transformer Attribution, LeGrad, ViT Grad-CAM (predicted class).
+#   Comparators: Rollout (target-independent) and predicted-target Patch Occlusion
+#   (perturbation-type reference; NOT independent confirmation).
+# - Intervention: 16x16 patch grid; primary operator Gaussian blur replacement
+#   (kernel 31); secondary operator image channel-mean replacement.
+# - Fractions [0.0, 0.1, 0.25, 0.5]; main analysis at 0.25 (top 25% patches).
+# - Controls: bottom-ranked patches (same count) and 20 fixed-seed random regions.
+#   Each declared control seed is combined with the global seed and image-ID
+#   offset; identical per-image orders are shared by every method/operator/model.
+
+seed: 42
+device: auto
+
+data:
+  root: data/pcam
+  image_size: 224
+  num_workers: 0
+
+models:
+  resnet_checkpoint: results/exp4_focal_weighted/checkpoints/resnet50_best.pt
+  expected_resnet_epoch: 6
+  vit_checkpoint: results/exp5_vit_focal_weighted/checkpoints/vit_b16_best.pt
+  expected_vit_epoch: 11
+  max_logit_difference: 0.001
+
+cohort:
+  source_manifest: results/cross_model_comparison/spatial_cohort.csv
+  comparison_group: resnet_correct_vit_wrong
+  # Fixed technical pilot: 8 FP + 8 FN = 16 images. Never used for formal inference.
+  pilot_samples_per_outcome: 8
+
+intervention:
+  patch_size: 16
+  fractions: [0.0, 0.1, 0.25, 0.5]
+  main_fraction: 0.25
+  blur_kernel: 31
+  batch_size: 16
+  occlusion_batch_size: 32
+  # Effective per-sample seed = global seed + first 8 hex chars of image id
+  # + the declared control seed. Every listed value therefore affects the run.
+  random_control_seeds: [100, 101, 102, 103, 104, 105, 106, 107, 108, 109,
+                         110, 111, 112, 113, 114, 115, 116, 117, 118, 119]
+  methods:
+    - transformer_attribution
+    - legrad
+    - gradcam
+    - rollout
+    - occlusion
+  main_methods: [transformer_attribution, legrad, gradcam]
+  operators: [blur, image_channel_mean]
+  primary_operator: blur
+
+statistics:
+  bootstrap_repetitions: 2000
+  bootstrap_seed: 42
+  alpha: 0.05
+
+output:
+  dir: results/counterfactual_intervention

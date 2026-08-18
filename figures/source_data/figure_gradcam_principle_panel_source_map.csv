@@ -1,0 +1,4 @@
+figure,panel,claim,source_file,row_filter,n,estimand,display_transform,limitation
+Grad-CAM principle,a - activation sources,"ResNet and ViT supply different spatial activation representations to the same Grad-CAM method family.","confirmed project implementations and model definitions",ResNet-50 and ViT-B/16,not applicable,method implementation,vector schematic; shapes simplified and not drawn to scale,"does not display measured activations or compare attribution quality"
+Grad-CAM principle,b - shared computation,"Grad-CAM uses gradients of a selected class score to weight activation channels before summation and ReLU.","established Grad-CAM definition",shared Grad-CAM route,not applicable,method definition,vector schematic; output grid is explicitly conceptual,"does not establish explanation faithfulness or pathology correctness"
+

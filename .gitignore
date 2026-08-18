@@ -1,0 +1,39 @@
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Local data and model artifacts: obtain separately; do not commit
+/data/pcam/
+*.pt
+*.pth
+*.ckpt
+
+# Generated experiment artifacts not needed to audit the reported tables
+/runs/
+/results/**/maps/
+/results/**/predicted_target_maps/
+/results/**/per_sample_figures/
+/results/**/pilot/
+
+# Generated figure exports; source scripts and source-data tables are tracked
+/figures/*.pdf
+/figures/*.png
+/figures/*.svg
+/figures/*.tif
+/figures/qa/
+
+# Local tools and editor files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Credentials and personal working notes
+.env
+.env.*
+*.key
+*.pem
+*.pfx

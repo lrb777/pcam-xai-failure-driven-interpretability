@@ -1,0 +1,10 @@
+torch
+torchvision
+numpy==1.26.4
+pandas
+scikit-learn
+Pillow
+PyYAML
+tqdm
+pytest
+torchcam @ https://github.com/frgfm/torch-cam/archive/5ec02d97cd93a55cf968598fb2abf1329e92eef2.zip#sha256=c1563a4fe8add1c1238e5609a7d79fe90a780f942c60e4010b94126beb61f3f6
