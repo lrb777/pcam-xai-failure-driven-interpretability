@@ -69,8 +69,3 @@ The exact ResNet-50 and ViT-B/16 checkpoints are distributed as assets of the
 every downloaded checkpoint against [MODEL_WEIGHTS_SHA256.txt](MODEL_WEIGHTS_SHA256.txt).
 The source code is released under the [MIT License](LICENSE).
 
-## Versioning for assessment
-
-Before adding the repository link to the report, create a release such as
-`v1.0-submission`, record its commit hash, and link to that immutable release
-rather than to a moving branch.
